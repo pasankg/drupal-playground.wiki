@@ -106,3 +106,10 @@ services:
     class: Drupal\Core\Cache\NullBackendFactory
 ```
 
+## Importing the database
+I've added my local database as a starting point where you can import the configurations into.
+To import the database, run below command.
+`ddev import-db --file=04-04-2024.sql.gz`
+
+[04-04-2024.sql.gz](https://github.com/pasankg/d10-playground/files/14893266/04-04-2024.sql.gz)
+
